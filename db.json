@@ -1,0 +1,10 @@
+{
+  "tasks": [
+    {
+      "task": "I want to eat ice cream",
+      "time": "04:00 PM",
+      "id": "WPkUFkzISx8"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
